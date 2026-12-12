@@ -134,12 +134,13 @@ function makeCanvas(size) {
 	};
 }
 
-const RED = [250, 35, 59, 255];
+// DA Apple Music 2026 (iOS/macOS 27.2) : noir et blanc, plus de rouge.
+const BLACK = [0, 0, 0, 255];
 const WHITE = [255, 255, 255, 255];
 
 function withBrandBackground(size, draw) {
 	const c = makeCanvas(size);
-	c.fillRoundedRect(0, 0, size, size, size * 0.19, RED);
+	c.fillRoundedRect(0, 0, size, size, size * 0.19, BLACK);
 	draw(c);
 	return c;
 }
@@ -300,7 +301,7 @@ function heartPoints(cx, cy, width) {
 function heartIcon(size) {
 	return withBrandBackground(size, (c) => {
 		c.fillPolygon(heartPoints(0.5, 0.5, 0.56), WHITE);
-		c.fillPolygon(heartPoints(0.5, 0.5, 0.56 * 0.68), RED);
+		c.fillPolygon(heartPoints(0.5, 0.5, 0.56 * 0.68), BLACK);
 	});
 }
 

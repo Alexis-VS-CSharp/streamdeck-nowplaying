@@ -65,7 +65,7 @@
       "range": { "min": 0, "max": 100 },
       "subtype": 0,
       "border_w": 0,
-      "bar_fill_c": "#FA233B",
+      "bar_fill_c": "#FFFFFF",
       "bar_bg_c": "#3A3A3A",
       "zOrder": 1
     }
