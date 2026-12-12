@@ -6,7 +6,7 @@
   "Description": "Affiche le titre en cours de lecture sur Apple Music (Windows) et permet de mettre en pause/reprendre.",
   "CodePath": "bin/plugin.js",
   "SDKVersion": 2,
-  "Version": "1.0.0.0",
+  "Version": "1.0.1.0",
   "Software": {
     "MinimumVersion": "6.5"
   },
